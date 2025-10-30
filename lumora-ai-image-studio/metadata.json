@@ -1,0 +1,5 @@
+{
+  "name": "Lumora AI Image Studio",
+  "description": "A web application that uses the Gemini API to generate high-quality images from text prompts, featuring various style and size options.",
+  "requestFramePermissions": []
+}
